@@ -82,4 +82,4 @@ The creators of this application and the underlying model do not accept any liab
 
 ##### Contact
 
-If you have any questions or ideas about improving the app, please contact me at [my email](aseemshehzad10@gmail.com)
+If you have any questions or ideas about improving the app, please contact me at [my email](mailto:aseemshehzad10@gmail.com)
