@@ -26,12 +26,12 @@ The machine learning model is trained a dataset of ~1000 studens who posted thei
 - Sponsor of Study(Self, Parents etc)
 - Previous Visa Attempts(0, 1 and so on)
 - Consultant Faviroute universities
-- Presense of Relatives in the US
+- Presence of Relatives in the US
 
 The choice of these factors was based on available data and the statistic that 80% variance is explained by these factors.
 
 The model's accuracy on unseen data is **76%** which means it can predict correctly 76% of the time. Detailed prediction of model's are as in the image:
-![accuracy](figures/accuracy.png)
+![accuracy](https://github.com/md-aseem/visa-approval-prediction-model/blob/main/figures/accuracy.png)
 
 Please refer to [confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix) to learn more about confusion matrix.
 
