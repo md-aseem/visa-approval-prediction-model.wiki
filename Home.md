@@ -31,6 +31,7 @@ The machine learning model is trained a dataset of ~1000 studens who posted thei
 The choice of these factors was based on available data and the statistic that 80% variance is explained by these factors.
 
 The model's accuracy on unseen data is **76%** which means it can predict correctly 76% of the time. Detailed prediction of model's are as in the image:
+
 ![accuracy](https://github.com/md-aseem/visa-approval-prediction-model/blob/main/figures/accuracy.png)
 
 Please refer to [confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix) to learn more about confusion matrix.
@@ -40,23 +41,23 @@ Please refer to [confusion matrix](https://en.wikipedia.org/wiki/Confusion_matri
 Following is a brief discussion of effects of different factors on visa approval.
 - **Effect of Degree Level**: The degree level seems to affect visa approval a lot. Phd, Masters, and Bachelors are, in order, favourable for visa approval. Phd has the highest chances of visa approval, while community college has the least chance(although latter statement is not statistically significant due to lack of data on community colleges)
 
-![by_degree](figures/by_degree.png)
+![by_degree](https://github.com/md-aseem/visa-approval-prediction-model/blob/main/figures/by_degree.png)
 
 - **Effect of Scholarship**: Having full or partial scholarship(more than 50%) increase the chances of visa approval significantly.
 
-![By Scholarship](figures\by_scholarship.png)
+![By Scholarship](https://github.com/md-aseem/visa-approval-prediction-model/blob/main/figures/by_scholarship.png)
 
 - **Effect of Program of Study**: Engineering has the best ratio of visa approval, while business studies has the worst. CS and IT also have bad visa approval ratios.
 
-![By Program of Study](figures/by_program.png)
+![By Program of Study](https://github.com/md-aseem/visa-approval-prediction-model/blob/main/figures/by_program.png)
 
 - **Effect of Choice of Sponsor**: University Sponsored studies(full assistantship) has the best percentage of visa approval. Self sponsor has the worst ratio.
 
-![By sponsor](figures/by_sponsor.png)
+![By sponsor](https://github.com/md-aseem/visa-approval-prediction-model/blob/main/figures/by_sponsor.png)
 
 - **Effect of Previous Visa Attempts**: The most likely visa approval is for the first attempt. Chances of approval decrease for further attemps.
 
-![By Visa Attempts](figures/by_attempts.png)
+![By Visa Attempts](https://github.com/md-aseem/visa-approval-prediction-model/blob/main/figures/by_attempts.png)
 
 
 ### How this Model Makes Predictions:
@@ -67,7 +68,7 @@ The machine learning model works based on the principles of maths and statistics
 
 Training data was scraped from the facebook group "Pakistani Students in the US". Many students occasionally post their visa interview experiences along with their profiles. These profiles and interview were used as the training data. The data was anonymized. The training data shows that 45% of the student visas were approved and 55% were rejected.
 
-![ratio](figures/ratio.png)
+![ratio](https://github.com/md-aseem/visa-approval-prediction-model/blob/main/figures/ratio.png)
 
 ### Disclaimer:
 
