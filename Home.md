@@ -22,12 +22,14 @@ __This application is created solely for the purpose of helping others. Everythi
 
 | Program                | Degree Level | University                               | Sponsor   | Scholarship         | Relatives               | Visa Attempt | Visa Result    |
 |------------------------|--------------|------------------------------------------|-----------|---------------------|-------------------------|--------------|----------------|
-| PhD in Physics         | PhD          | Purdue University                        | NaN       | Fully funded        | No                      | First        | Approved       |
-| MBA                    | Masters      | Oklahoma City University                 | Parents   | NaN                 | Father s                | Third        | Refused        |
-| Nutrition in Psychology| Masters      | Illinois State University                | Mother    | NaN                 | NaN                     | First        | Refused        |
-| Computer Science       | Masters      | University of the Pacific                | Father    | NaN                 | NaN                     | Second       | Approved       |
-| MBA                    | Masters      | New York Institute of Technology         | Father    | NaN                 | NaN                     | First        | Refused        |
-| Data Science           | Masters      | University of New Haven                  | Father    | NaN                 | NaN                     | Second       | Rejected       |
+| PhD in Physics         | PhD          | Purdue University                        | No        | Fully funded        | No                      | First        | Approved       |
+| MBA                    | Masters      | Oklahoma City University                 | Parents   | No                  | Father s                | Third        | Refused        |
+| Nutrition in Psychology| Masters      | Illinois State University                | Mother    | No                  | No                      | First        | Refused        |
+| Computer Science       | Masters      | University of the Pacific                | Father    | No                  | No                      | Second       | Approved       |
+| MBA                    | Masters      | New York Institute of Technology         | Father    | No                  | No                      | First        | Refused        |
+| Data Science           | Masters      | University of New Haven                  | Father    | No                  | No                      | Second       | Rejected       |
+| Marketing              | Bachelors    | St Louis University                      | Father    | No                  | 2 brothers, 2 sisters   | Second       | Refused        |
+| Information Technology | Bachelors    | No                                      | Father and| 14000 USD per year  | One younger brother     | Second       | Refused        |
 
 ### Model Accuracy Results
 
