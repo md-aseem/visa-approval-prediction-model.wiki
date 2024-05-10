@@ -1,6 +1,7 @@
 ## US Student Visa Prediction for Pakistan
 
 [Access the app](https://websitecustom-17313.uk.r.appspot.com/)
+
 This document describes the process of using AI/Machine learning to predict student visa approval chances for Pakistani Students. The model has been training on the data of ~1000 students who posted in the facebook group "Pakistani Students in USA" in the past 2 years(2022-2024). The application code, including training data and model creation is hosted on [github](https://github.com/md-aseem/visa-approval-prediction-model?tab=readme-ov-file). Please feel free to look into the code for complete details.
 
 __This application is created solely for the purpose of helping others. Everything about this is transparent. The creator of the app seeks no financial benefit in any shape or form, including visa consulting.__
