@@ -23,13 +23,11 @@ __This application is created solely for the purpose of helping others. Everythi
 | Program                | Degree Level | University                               | Sponsor   | Scholarship         | Relatives               | Visa Attempt | Visa Result    |
 |------------------------|--------------|------------------------------------------|-----------|---------------------|-------------------------|--------------|----------------|
 | PhD in Physics         | PhD          | Purdue University                        | NaN       | Fully funded        | No                      | First        | Approved       |
-| Cyber Security         | Masters      | UD                                       | Uncle     | NaN                 | Uncle                   | First        | Refused        |
 | MBA                    | Masters      | Oklahoma City University                 | Parents   | NaN                 | Father s                | Third        | Refused        |
 | Nutrition in Psychology| Masters      | Illinois State University                | Mother    | NaN                 | NaN                     | First        | Refused        |
 | Computer Science       | Masters      | University of the Pacific                | Father    | NaN                 | NaN                     | Second       | Approved       |
 | MBA                    | Masters      | New York Institute of Technology         | Father    | NaN                 | NaN                     | First        | Refused        |
 | Data Science           | Masters      | University of New Haven                  | Father    | NaN                 | NaN                     | Second       | Rejected       |
-| Technology Management  | Masters      | University of Massachusetts Dartmouth    | NaN       | NaN                 | NaN                     | First        | Refused        |
 
 ### Model Accuracy Results
 
