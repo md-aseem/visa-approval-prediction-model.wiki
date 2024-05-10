@@ -27,9 +27,8 @@ __This application is created solely for the purpose of helping others. Everythi
 | Nutrition in Psychology| Masters      | Illinois State University                | Mother    | No                  | No                      | First        | Refused        |
 | Computer Science       | Masters      | University of the Pacific                | Father    | No                  | No                      | Second       | Approved       |
 | MBA                    | Masters      | New York Institute of Technology         | Father    | No                  | No                      | First        | Refused        |
-| Data Science           | Masters      | University of New Haven                  | Father    | No                  | No                      | Second       | Rejected       |
 | Marketing              | Bachelors    | St Louis University                      | Father    | No                  | 2 brothers, 2 sisters   | Second       | Refused        |
-| Information Technology | Bachelors    | No                                      | Father and| 14000 USD per year  | One younger brother     | Second       | Refused        |
+| Information Technology | Bachelors    | No                                      | Father  | 14000 USD per year  | One younger brother     | Second       | Refused        |
 
 ### Model Accuracy Results
 
