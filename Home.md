@@ -6,6 +6,7 @@ __This application is created solely for the purpose of helping others. Everythi
 
 ### Table of Contents
 
+- Sample Data
 - Model Accuracy Results
 - Interesting Findings from the data
     - Effect of Degree Level on Visa Aproval
@@ -16,6 +17,23 @@ __This application is created solely for the purpose of helping others. Everythi
 - How this model makes predictions?
     - Training Data Scraping
 - Disclaimer
+
+### Sample Data
+
+| Program                | Degree Level | University                               | Sponsor   | Scholarship         | Relatives               | Visa Attempt | Visa Result    |
+|------------------------|--------------|------------------------------------------|-----------|---------------------|-------------------------|--------------|----------------|
+| PhD in Physics         | PhD          | Purdue University                        | NaN       | Fully funded        | No                      | First        | Approved       |
+| Cyber Security         | Masters      | UD                                       | Uncle     | NaN                 | Uncle                   | First        | Refused        |
+| MBA                    | Masters      | Oklahoma City University                 | Parents   | NaN                 | Father s                | Third        | Refused        |
+| Nutrition in Psychology| Masters      | Illinois State University                | Mother    | NaN                 | NaN                     | First        | Refused        |
+| Computer Science       | Masters      | University of the Pacific                | Father    | NaN                 | NaN                     | Second       | Approved       |
+| MBA                    | Masters      | New York Institute of Technology         | Father    | NaN                 | NaN                     | First        | Refused        |
+| Data Science           | Masters      | University of New Haven                  | Father    | NaN                 | NaN                     | Second       | Rejected       |
+| Technology Management  | Masters      | University of Massachusetts Dartmouth    | NaN       | NaN                 | NaN                     | First        | Refused        |
+| Marketing              | Bachelors    | St Louis University                      | Father    | NaN                 | 2 brothers, 2 sisters   | Second       | Refused        |
+| Information Technology | Bachelors    | NaN                                     | Father and| 14000 USD per year  | One younger brother     | Second       | Refused        |
+| Mechanical Engineering | Masters      | NaN                                     | Father    | Yes                 | NaN                     | First        | Refused (221(g))|
+
 
 ### Model Accuracy Results
 
