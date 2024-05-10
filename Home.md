@@ -30,10 +30,6 @@ __This application is created solely for the purpose of helping others. Everythi
 | MBA                    | Masters      | New York Institute of Technology         | Father    | NaN                 | NaN                     | First        | Refused        |
 | Data Science           | Masters      | University of New Haven                  | Father    | NaN                 | NaN                     | Second       | Rejected       |
 | Technology Management  | Masters      | University of Massachusetts Dartmouth    | NaN       | NaN                 | NaN                     | First        | Refused        |
-| Marketing              | Bachelors    | St Louis University                      | Father    | NaN                 | 2 brothers, 2 sisters   | Second       | Refused        |
-| Information Technology | Bachelors    | NaN                                     | Father and| 14000 USD per year  | One younger brother     | Second       | Refused        |
-| Mechanical Engineering | Masters      | NaN                                     | Father    | Yes                 | NaN                     | First        | Refused (221(g))|
-
 
 ### Model Accuracy Results
 
